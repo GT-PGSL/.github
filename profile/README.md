@@ -24,6 +24,8 @@ The lab brings together radar geophysicists and ice sheet modelers who work on t
 
 - **EAS 1600**: Introduction to Environmental Sciences
 - **EAS 4803 / 8803**: Radar Remote Sensing
+- **EAS 3610**: Introduction to Geophysics
+- **EAS 4803 / 8803**: Ice and Climate 
 
 ## Join the lab
 
