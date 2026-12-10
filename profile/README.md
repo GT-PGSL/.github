@@ -1,72 +1,36 @@
-# 🧊 Polar Geophysical Simulation Lab (PGSL)
-### Georgia Institute of Technology
+# Polar Geophysical Simulation Lab (PGSL)
 
-Welcome to the official GitHub repository for the **Polar Geophysical Simulation Lab** - where cutting-edge geophysics meets machine learning to unlock the secrets of Earth's polar regions.
+**Georgia Institute of Technology · School of Earth and Atmospheric Sciences**
 
-## 🎯 Our Mission
+We study the beds of the Greenland and Antarctic ice sheets: where water collects, how warm the ice is, and how rough the bed is. These conditions control how fast ice flows to the ocean. We infer them by combining airborne radar sounding, machine learning and numerical ice sheet models, and use them to improve projections of ice loss and sea-level rise.
 
-We're tackling one of the most pressing challenges of our time: understanding how polar ice sheets respond to climate change. Through innovative combinations of **geophysical surveys**, **machine learning**, and **numerical modeling**, we're building the scientific foundation needed to predict future ice sheet behavior and sea level rise.
+The lab brings together radar geophysicists and ice sheet modelers who work on the same questions from both sides.
 
-## 🔬 What We Do
+## Research
 
-### **Field Research Adventures**
-- Deploy state-of-the-art geophysical equipment in Greenland and Antarctica
-- Collect radar and seismic data to peer beneath kilometers of ice
-- Investigate ice sheet internal structures and basal conditions in some of Earth's most remote locations
+| Area | What we do |
+| --- | --- |
+| **Radar sounding** | Process and interpret ice-penetrating radar to infer basal water, thermal state and bed properties beneath Greenland and Antarctica |
+| **Machine learning for radar** | Methods that extract bed echoes, internal layers and other signals from large radar archives |
+| **Ice sheet modeling** | Combine radar observations with ice sheet models, so that models start from what the radar shows |
+| **Glacier hydrology** | How meltwater moves through and beneath glaciers, and how it changes ice flow |
+| **Ice shelves and the ocean** | How ice shelves interact with the ocean, including historical radar over the Ross Ice Shelf |
 
-### **AI-Powered Discovery**
-- Develop machine learning algorithms to extract insights from complex geophysical datasets
-- Create automated tools for processing and interpreting ice-penetrating radar data
-- Build predictive models that reveal hidden patterns in polar ice behavior
+## Software
 
-### **Advanced Modeling**
-- Integrate field observations with numerical ice sheet models
-- Improve climate projections by incorporating real-world geophysical constraints
-- Bridge the gap between observations and predictions
+- **pyopr**: a Python port of CReSIS's Open Polar Radar (OPR) toolbox, which turns raw radar data into the products CReSIS publishes. In testing with CReSIS; a public release will follow.
 
+## Teaching
 
-## 📋 Current Projects
-
-Our GitHub repositories showcase active research in:
-- **User-Guided Calibration Tools**: Making geophysical data processing more accessible
-- **Python Development**: Building robust analysis pipelines with comprehensive documentation
-- **Interactive Visualization**: Jupyter notebooks with advanced plotting capabilities
-- **Documentation Enhancement**: Professional technical writing and visual design
-
-## 🎓 Educational Excellence
-
-### **Undergraduate Courses**
 - **EAS 1600**: Introduction to Environmental Sciences
-- **EAS 3610**: Introduction to Geophysics
+- **EAS 4803 / 8803**: Radar Remote Sensing
 
-### **Graduate Courses**
-- **EAS 8803**: Glacier and Ice Sheet Dynamics
+## Join the lab
 
-## 🚀 Getting Started
+We welcome graduate students, postdocs and undergraduates interested in polar geophysics, programming and data analysis. Email Winnie Chu with your research interests, a CV, and the position you are looking for (undergraduate, M.S., Ph.D. or postdoc). See also the [Opportunities](https://pgsl.eas.gatech.edu/) page.
 
-### **Students Ready to Dive In**
-Email us with:
-- Your research interests and career goals
-- Resume/CV highlighting relevant experience
-- Position type (Master's, Ph.D., Postdoc, or Undergraduate)
-- Writing sample (optional but encouraged)
+## Contact
 
-### **High School & Undergraduate Students**
-Perfect for students who:
-- Are passionate about climate science and polar regions
-- Want to learn programming and data analysis
-- Are curious about how Earth systems work
-- Seek hands-on research experience
-
-## 🤝 Collaboration & Contact
-
-**Lab Director**: Prof. Winnie Chu  
-**Email**: wchu38@gatech.edu  
-**Office**: Ford ES&T, Room 3240
-
-**Lab Location**:  
-Ford Earth & Technology Building, Room 3175  
-311 Ferst Dr NW, Atlanta, GA 30332
-
-**Learn More**: https://pgsl.eas.gatech.edu/
-
+**Winnie Chu**, Associate Professor · winnie.chu@eas.gatech.edu
+Ford Environmental Science & Technology Building, 311 Ferst Drive NW, Atlanta, GA 30332
+Lab website: https://pgsl.eas.gatech.edu/
